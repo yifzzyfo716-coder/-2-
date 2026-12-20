@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <title>เครื่องไฟวัยรุ่น 2 — 3D Sound System Builder</title>
+    <meta
+      name="description"
+      content="เกม 3D สร้างและปรับแต่งชุดเครื่องเสียงลำโพง ซับวูฟเฟอร์ มิกเซอร์ ครอสโอเวอร์ มุมมองบุคคลที่ 3 พร้อมระบบมัลติเพลเยอร์และแชทเสียง"
+    />
+    <meta property="og:title" content="เครื่องไฟวัยรุ่น 2 — 3D Sound System Builder" />
+    <meta
+      property="og:description"
+      content="เกม 3D สร้างและปรับแต่งชุดเครื่องเสียงลำโพง ซับวูฟเฟอร์ มิกเซอร์ ครอสโอเวอร์ มุมมองบุคคลที่ 3 พร้อมระบบมัลติเพลเยอร์และแชทเสียง"
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Kanit:wght@400;500;600;700&family=Noto+Sans+Myanmar:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      html, body, #root {
+        background-color: #0b0d11;
+        color: #f3f4f6;
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+      }
+    </style>
+  </head>
+  <body class="bg-[#0b0d11] text-[#f3f4f6] overflow-hidden select-none">
+    <div id="root"></div>
+    <script>
+      window.addEventListener('unhandledrejection', function (event) {
+        var reason = event && event.reason;
+        var msg = typeof reason === 'string' ? reason : (reason && reason.message) || '';
+        if (msg.indexOf('WebSocket closed without opened') !== -1) {
+          event.preventDefault();
+        }
+      });
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

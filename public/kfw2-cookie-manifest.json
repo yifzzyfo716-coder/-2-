@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "cookieName": "kfw2_data_cookie_v1",
+  "maxCookieBytes": 3072,
+  "maxAgeSec": 31536000,
+  "dataKeys": [
+    "save_slots",
+    "entitlements",
+    "phone_data",
+    "eq_presets",
+    "preferences"
+  ]
+}

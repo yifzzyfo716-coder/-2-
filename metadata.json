@@ -1,0 +1,6 @@
+{
+  "name": "เครื่องไฟวัยรุ่น 2",
+  "description": "เกม 3D สร้างและปรับแต่งชุดเครื่องเสียงลำโพง ซับวูฟเฟอร์ มิกเซอร์ ครอสโอเวอร์ มุมมองบุคคลที่ 3 พร้อมระบบมัลติเพลเยอร์และแชทเสียงในโลกวัดโคกนาวและชายหาด",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

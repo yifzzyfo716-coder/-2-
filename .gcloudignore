@@ -1,0 +1,11 @@
+.gcloudignore
+.git/
+node_modules/
+.aistudio/
+.playwright-cli/
+build/
+coverage/
+*.log
+.DS_Store
+.env*
+!.env.example
